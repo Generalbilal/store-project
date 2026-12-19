@@ -10,8 +10,13 @@
 <div class="container py-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h2>التصنيفات</h2>
-        <a href="/products" class="btn btn-outline-primary">المنتجات</a>
-    </div>
+        <div class="d-flex gap-2">
+            <a href="/products" class="btn btn-outline-primary">المنتجات</a>
+            <form action="/logout" method="POST">
+                @csrf
+                <button type="submit" class="btn btn-outline-danger">تسجيل الخروج</button>
+            </form>
+        </div>    </div>
 
     <div class="card mb-4">
         <div class="card-body">
